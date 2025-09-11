@@ -1,8 +1,5 @@
 # Resource Adequacy Viewer Tool in Python (pyRAVT)
-
-<p align="center">
-  <img alt="pyRAVT" src="pyRAVT_logo.png">
-</p>
+![pyRAVT](pyRAVT_logo.png)
 
 ## Introduction 
 

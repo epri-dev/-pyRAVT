@@ -1,0 +1,23 @@
+name: '$(Year:yyyy).$(Month).$(DayOfMonth).$(Rev:r)'
+
+trigger:
+- main
+- master
+
+resources:
+  repositories:
+  - repository: templates
+    type: git
+    name: SQA SWS/SSDF-SWS
+    
+extends:
+  template: Desktop-Skeleton.yml@templates
+  parameters:
+    #Cloud Scan
+    SASTGroup: '"ED & CS"'
+    additionalParamsSASTCloud:
+
+    #OnPrem
+    SASTonPrem: false #set to True if onprem is used
+    #SASTProjectName:
+    #incScan: 

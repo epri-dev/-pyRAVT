@@ -51,7 +51,7 @@ Initial version
 
 ## Contacts
 For more information, please contact: 
-- Jo Ann Rañola, [jranola@epri.com](mailto:JRanola@epri.com)
-- Irene Danti Lopez, [jranola@epri.com](mailto:IDantiLopez@epri.com)
+- Jo Ann Rañola, [JRanola@epri.com](mailto:JRanola@epri.com)
+- Irene Danti Lopez, [IDantiLopez@epri.com](mailto:IDantiLopez@epri.com)
 - Anna Lafoyiannis, [ALafoyiannis@epri.com](mailto:ALafoyiannis@epri.com)
 - Genevieve de Mijolla, [GdeMijolla@epri.com](GdeMijolla@epri.com)
